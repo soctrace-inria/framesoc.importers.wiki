@@ -24,7 +24,7 @@ Framesoc provides a Paje Importer to import Paje traces into the
 analysis framework.  This importer internally uses the `pj_dump` tool. 
 
 Framesoc provides also a Paje Dump Importer. This importer does **not** 
-take as input as Paje trace. It takes as input a trace produced
+take as input a Paje trace. It takes as input a trace produced
 dumping a Paje trace with the `pj_dump` tool. 
 
 If the Framesoc Paje Importer fails, please verify that **all** the
