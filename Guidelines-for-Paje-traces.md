@@ -28,7 +28,7 @@ take as input as Paje trace. It takes as input a trace produced
 dumping a Paje trace with the `pj_dump` tool. 
 
 If the Framesoc Paje Importer fails, please verify that **all** the
-conditions listed in the [format guidelines](Paje format guidelines) section are met. If this is
+conditions listed in the [format guidelines](https://github.com/soctrace-inria/framesoc.importers/wiki/Guidelines-for-Paje-traces#paje-format-guidelines) section are met. If this is
 the case, this probably means that there is a problem with `pj_dump` or
 with the Framesoc Paje Importer.
 
