@@ -20,10 +20,10 @@ http://paje.sourceforge.net/download/publication/lang-paje.pdf
 
 # Importing Paje traces into Framesoc 
  
-Framesoc provides a Paje Importer to import Paje traces into the 
+Framesoc provides a Paje Importer (**only for Linux**) to import Paje traces into the 
 analysis framework.  This importer internally uses the `pj_dump` tool. 
 
-Framesoc provides also a Paje Dump Importer. This importer does **not** 
+Framesoc provides also a Paje Dump Importer (**multi-platform**). This importer does **not** 
 take as input a Paje trace. It takes as input a trace produced
 dumping a Paje trace with the `pj_dump` tool. 
 
