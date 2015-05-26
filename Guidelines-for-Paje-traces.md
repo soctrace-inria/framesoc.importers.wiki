@@ -21,7 +21,7 @@ http://paje.sourceforge.net/download/publication/lang-paje.pdf
 # Importing Paje traces into Framesoc 
  
 Framesoc provides a Paje Importer (**only for Linux**) to import Paje traces into the analysis framework.  Currently, this importer internally uses the `pj_dump` tool provided with Framesoc. We provide both 64 and 32 bits binaries of `pj_dump` for Linux. Frameoc will automatically use the correct version depending on the architecture it runs on. 
-If you want to use your own compiled `pj_dump` (e.g., for Windows), please write your executable path in the configuration file
+If you want to use your own compiled `pj_dump`, please write your executable path in the configuration file
 
 `<eclipse_dir>/configuration/fr.inria.soctrace.tools.importer.paje/pj_dump.path`
 
